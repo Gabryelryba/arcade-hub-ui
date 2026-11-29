@@ -1,5 +1,9 @@
 # arcade-hub-ui
 
+> **English summary**
+> Shared front-end package for three real-time multiplayer browser games ([Adivinha Palavra](https://adivinha-palavra.onrender.com), [Liga Pontos](https://liga-pontos.onrender.com), [Risca Palito](https://risca-palito.onrender.com)): Svelte 5 components, a Socket.IO client with reconnection, invites, i18n, and a tokenized color palette with contrast tests.
+> Distributed as a git dependency pinned by tag; each game site compiles the source with Vite. The detailed docs below are in Portuguese.
+
 Código compartilhado pelos sites dos jogos (Arcade Hub): componentes Svelte, conexão Socket.IO, nome do jogador, convites, textos (i18n) e estilos globais. Cada jogo é um site independente (`risca-palito-front`, `liga-pontos-front`, `adivinha-palavra-front`) e instala este pacote.
 
 O pacote não tem build: publica os arquivos `.svelte` e `.js` fonte, e o Vite de cada site compila.
